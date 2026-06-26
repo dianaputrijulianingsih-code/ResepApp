@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.diana.resepapp-mergeDebugResources-57:/layout/fragment_edit_profile.xml",
+        "source": "com.diana.resepapp-main-60:/layout/fragment_edit_profile.xml"
+    },
+    {
+        "merged": "com.diana.resepapp-mergeDebugResources-57:/layout/fragment_home.xml",
+        "source": "com.diana.resepapp-main-60:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.diana.resepapp-mergeDebugResources-57:/layout/item_bookmark.xml",
+        "source": "com.diana.resepapp-main-60:/layout/item_bookmark.xml"
+    },
+    {
+        "merged": "com.diana.resepapp-mergeDebugResources-57:/layout/fragment_login.xml",
+        "source": "com.diana.resepapp-main-60:/layout/fragment_login.xml"
+    },
+    {
+        "merged": "com.diana.resepapp-mergeDebugResources-57:/layout/fragment_register.xml",
+        "source": "com.diana.resepapp-main-60:/layout/fragment_register.xml"
+    },
+    {
+        "merged": "com.diana.resepapp-mergeDebugResources-57:/layout/activity_main.xml",
+        "source": "com.diana.resepapp-main-60:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.diana.resepapp-mergeDebugResources-57:/layout/fragment_profile.xml",
+        "source": "com.diana.resepapp-main-60:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.diana.resepapp-mergeDebugResources-57:/layout/item_meal.xml",
+        "source": "com.diana.resepapp-main-60:/layout/item_meal.xml"
+    },
+    {
+        "merged": "com.diana.resepapp-mergeDebugResources-57:/layout/fragment_detail.xml",
+        "source": "com.diana.resepapp-main-60:/layout/fragment_detail.xml"
+    },
+    {
+        "merged": "com.diana.resepapp-mergeDebugResources-57:/layout/fragment_favorite.xml",
+        "source": "com.diana.resepapp-main-60:/layout/fragment_favorite.xml"
+    },
+    {
+        "merged": "com.diana.resepapp-mergeDebugResources-57:/layout/fragment_splash.xml",
+        "source": "com.diana.resepapp-main-60:/layout/fragment_splash.xml"
+    }
+]

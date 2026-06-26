@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base theme - PAKSA LIGHT agar tidak ada masalah warna gelap -->
+    <style name="Base.Theme.ResepApp" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">#FF6B35</item>
+        <item name="colorPrimaryVariant">#E55A28</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#FFE0D6</item>
+        <item name="colorOnSecondary">#1A1A1A</item>
+        <item name="android:windowBackground">@color/bg_light</item>
+        <item name="android:textColor">#1A1A1A</item>
+        <item name="windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+        <!-- Paksa warna teks EditText hitam -->
+        <item name="android:editTextColor">#1A1A1A</item>
+        <item name="android:textColorHint">#9E9E9E</item>
+    </style>
+
+    <style name="Theme.ResepApp" parent="Base.Theme.ResepApp" />
+
+    <!-- Style untuk sudut gambar membulat pada item bookmark -->
+    <style name="RoundedImage" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">10dp</item>
+    </style>
+
+    <!-- Style untuk SearchView agar teks selalu hitam -->
+    <style name="SearchViewTextStyle" parent="Widget.AppCompat.SearchView">
+        <item name="android:editTextColor">#1A1A1A</item>
+        <item name="android:textColor">#1A1A1A</item>
+        <item name="android:textColorHint">#9E9E9E</item>
+    </style>
+
+    <!-- Tema khusus Splash - background oranye dari awal -->
+    <style name="Theme.ResepApp.Splash" parent="Base.Theme.ResepApp">
+        <item name="android:windowBackground">#FF6B35</item>
+        <item name="android:statusBarColor">#FF6B35</item>
+        <item name="android:navigationBarColor">#FF6B35</item>
+    </style>
+</resources>
